@@ -110,9 +110,9 @@ def units(name, data):
         raise ValueError("Choose PDF, DOCX, TXT or CSV.")
 
 
-def prepare(name, data):
-    if not 0 < len(data) <= MAX_BYTES:
-        raise ValueError("Choose a nonempty file up to 3 MiB.")
+def prepare(name, data, *, originals=None, max_bytes=MAX_BYTES):
+    if not 0 < len(data) <= max_bytes:
+        raise ValueError(f"Choose a nonempty file up to {max_bytes // 1048576} MiB.")
     passages = []
     size = 0
     for label, raw in units(name, data):
@@ -123,6 +123,13 @@ def prepare(name, data):
         size += len(raw)
         if size > 180_000 or len(passages) >= 1500:
             raise ValueError("Try a shorter excerpt of this file.")
+        if (
+            originals is not None
+            and body
+            and not fields
+            and not label.startswith("Table ")
+        ):
+            originals.append((label, body))
         if fields:
             passages.append(
                 {"id": len(passages), "location": label, "body": body, "fields": fields}
@@ -141,6 +148,70 @@ def prepare(name, data):
     if not passages:
         raise ValueError("No readable text found. Try a text-based file.")
     return passages
+
+
+SECTION = r"(section|chapter|part)\s*[-–—:]?\s*([a-z]|\d{1,4}|[ivxlcdm]{2,8})"
+HEADING = re.compile(SECTION + r"(?:[.:–—-].*|\s+[-:–—(].*)?", re.I)
+REQUEST = re.compile(
+    r"(?:(?:please )?(?:can you |could you )?(?:find|show|list|give|extract|display|copy|get|read|print)(?: me)? |what are |which are )?"
+    r"(?:all (?:of )?)?(?:the )?(?:(?:questions?|text|contents?|items?) (?:is|in|from|of|under|for) (?:the )?)?"
+    + SECTION
+    + r"(?: questions?| contents?)?[?.!]*",
+    re.I,
+)
+
+
+def section_result(query, originals):
+    """Return the original section with source locations, before ranking chunks."""
+    request = REQUEST.fullmatch(" ".join(query.lower().split()))
+    if not request or not originals:
+        return None
+    kind, number = request.groups()
+    title = f"{kind.title()} {number.upper()}"
+    blocks = []
+    active = False
+    seen = False
+    for label, body in originals:
+        for line in body.splitlines():
+            heading = HEADING.fullmatch(line.strip())
+            if heading and heading[1].lower() == kind:
+                active = heading[2].lower() == number
+                if active and seen:
+                    return (
+                        title,
+                        [],
+                        f"Multiple headings match {title}. Please check the original document.",
+                    )
+                seen |= active
+                continue
+            if active and line.strip():
+                if not blocks or blocks[-1][0] != label:
+                    blocks.append((label, []))
+                blocks[-1][1].append(line.strip())
+    if not blocks:
+        return (
+            title,
+            [],
+            f"I couldn't find readable text under a unique {title} heading.",
+        )
+    return title, blocks, None
+
+
+def missing_definition(query, originals):
+    """Avoid mistaking a related fact in an exam for a requested definition."""
+    question = " ".join(query.lower().split()).rstrip("?. ")
+    match = re.fullmatch(r"(?:what is|define) (.+)", question)
+    if not match or not originals:
+        return False
+    body = "\n".join(" ".join(text.lower().split()) for _, text in originals)
+    term = re.escape(match[1])
+    if not re.search(r"\b(?:what is|define) " + term + r"\s*[?.]", body):
+        return False
+    return not re.search(
+        r"\b" + term + r"(?: (?:is|means|refers to|describes)\b|\s*[:–—])"
+        r"|\b(?:known as|called) " + term + r"\b",
+        body,
+    )
 
 
 def terms(text):

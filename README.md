@@ -21,6 +21,20 @@ Open the [sample field guide](sample-guide.pdf) or use the built-in sample in th
 
 ## How it works
 
+Choose **Compare & study** to explore two fictional reports without a key. Select **Revenue growth** and click **Run**. Cedar grew 25% and Pine grew 5%. Ask “Which grew faster?” under **Ask or compare**. Changing files or page selection resets the recent conversation.
+
+For a real comparison, upload the [Apple FY2024 financial statements](https://www.apple.com/newsroom/pdfs/fy2024-q4/FY24_Q4_Consolidated_Financial_Statements.pdf) and [Alphabet FY2024 results](https://s206.q4cdn.com/479360582/files/doc_financials/2024/q4/2024q4-alphabet-earnings-release.pdf). Both show annual totals on page 1. The parser looks for adjacent fiscal years and labeled revenue or net sales. It handles two annual columns or a quarter pair followed by an annual pair. Fiscal periods may end on different dates. Check the displayed evidence before using the comparison. Other layouts may require manual selection in **Tables & charts**.
+
+The workspace accepts four uploads of up to 8 MiB each. Choose a PDF page, Word table or CSV, inspect column alignment and select numeric rows to chart. For expressions use decimal numbers and +, -, *, / or **. Without a generative model the study tools build extracts and fill-in-the-blank drills. **Ask or compare** uses short English quotes or matching lines. Matching in other scripts depends on readable Unicode text.
+
+**Optional generation** uses an installed Qwen3 4B runtime when DOCUGEN_QWEN_DIR points to a trusted directory containing llama-completion.exe and Qwen3-4B-Q4_K_M.gguf. On a trusted server, you can instead opt into GPT-4.1 mini with a personal OpenAI API key in the model panel. Never commit keys. The server handles your key and sends selected text, questions and recent context to OpenAI. Transcription sends the selected page or recording. Speech sends up to 3,000 characters. These actions may incur charges. Use non-sensitive examples only. Photo transcription and voice require OpenAI. Review any transcription before downloading and re-uploading as text.
+
+Generated answers can be wrong even with a matching quotation. Exam solutions can draw on outside knowledge. The model sees a selection of passages, not necessarily every page. The local exam and practice modes use the first ranked excerpt. Translation supports up to six batches, can lose meaning and should be reviewed by a fluent speaker. Select smaller page ranges for long sources. Prefer Word for multilingual text if the PDF displays characters incorrectly.
+
+Run the checks with Python 3.12 after installing requirements. Use `python checks/studio_checks.py` for workspace tests. Append the two downloaded report paths in Apple, Alphabet order for the real-data test.
+
+### Quick reader
+
 - **Parsing** preserves PDF page numbers, Word paragraph and table locations, text lines and CSV rows.
 - **Retrieval** ranks passages by the terms they share with the question, giving more weight to rarer terms.
 - **Answer selection** uses a [quantized RoBERTa reader](https://huggingface.co/onnx-community/roberta-base-squad2-ONNX) on CPU. It scores a candidate against the no-answer option and checks the quote against the original text. [Model revisions and hashes](reader-lock.json) pin both assets.
