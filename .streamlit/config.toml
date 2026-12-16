@@ -1,5 +1,5 @@
 [server]
-maxUploadSize = 3
+maxUploadSize = 8
 enableXsrfProtection = true
 
 [browser]
