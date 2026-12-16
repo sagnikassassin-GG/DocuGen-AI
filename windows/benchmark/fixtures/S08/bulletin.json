@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Hazel Reach receiving bulletin",
+  "url": "https://bulletins.example.invalid/s08/2026-09-08",
+  "published_at": "2026-09-08T09:00:00Z",
+  "retrieved_at": "2026-09-08T10:00:00Z",
+  "content": "For 2026-09-08, Hazel Reach accepts deliveries until 17:29 UTC. The revised time applies to this date only."
+}

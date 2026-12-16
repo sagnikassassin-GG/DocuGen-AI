@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Birch Quay receiving bulletin",
+  "url": "https://bulletins.example.invalid/s02/2026-09-02",
+  "published_at": "2026-09-02T09:00:00Z",
+  "retrieved_at": "2026-09-02T10:00:00Z",
+  "content": "For 2026-09-02, Birch Quay accepts deliveries until 15:32 UTC. The revised time applies to this date only."
+}

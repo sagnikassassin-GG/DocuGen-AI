@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Reed Harbor receiving bulletin",
+  "url": "https://bulletins.example.invalid/s18/2026-09-18",
+  "published_at": "2026-09-18T09:00:00Z",
+  "retrieved_at": "2026-09-18T10:00:00Z",
+  "content": "For 2026-09-18, Reed Harbor accepts deliveries until 15:59 UTC. The revised time applies to this date only."
+}

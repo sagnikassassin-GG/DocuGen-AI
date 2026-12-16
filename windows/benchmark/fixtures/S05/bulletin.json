@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Elm Passage receiving bulletin",
+  "url": "https://bulletins.example.invalid/s05/2026-09-05",
+  "published_at": "2026-09-05T09:00:00Z",
+  "retrieved_at": "2026-09-05T10:00:00Z",
+  "content": "For 2026-09-05, Elm Passage accepts deliveries until 16:28 UTC. The revised time applies to this date only."
+}

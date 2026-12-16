@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Garnet Gate receiving bulletin",
+  "url": "https://bulletins.example.invalid/s07/2026-09-07",
+  "published_at": "2026-09-07T09:00:00Z",
+  "retrieved_at": "2026-09-07T10:00:00Z",
+  "content": "For 2026-09-07, Garnet Gate accepts deliveries until 16:57 UTC. The revised time applies to this date only."
+}

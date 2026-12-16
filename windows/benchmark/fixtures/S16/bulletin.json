@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Pine Strand receiving bulletin",
+  "url": "https://bulletins.example.invalid/s16/2026-09-16",
+  "published_at": "2026-09-16T09:00:00Z",
+  "retrieved_at": "2026-09-16T10:00:00Z",
+  "content": "For 2026-09-16, Pine Strand accepts deliveries until 16:40 UTC. The revised time applies to this date only."
+}

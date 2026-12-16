@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Kestrel Point receiving bulletin",
+  "url": "https://bulletins.example.invalid/s11/2026-09-11",
+  "published_at": "2026-09-11T09:00:00Z",
+  "retrieved_at": "2026-09-11T10:00:00Z",
+  "content": "For 2026-09-11, Kestrel Point accepts deliveries until 15:15 UTC. The revised time applies to this date only."
+}

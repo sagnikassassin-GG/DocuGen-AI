@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Copper Rise receiving bulletin",
+  "url": "https://bulletins.example.invalid/s03/2026-09-03",
+  "published_at": "2026-09-03T09:00:00Z",
+  "retrieved_at": "2026-09-03T10:00:00Z",
+  "content": "For 2026-09-03, Copper Rise accepts deliveries until 16:04 UTC. The revised time applies to this date only."
+}

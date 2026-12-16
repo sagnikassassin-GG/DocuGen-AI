@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Ochre Hill receiving bulletin",
+  "url": "https://bulletins.example.invalid/s15/2026-09-15",
+  "published_at": "2026-09-15T09:00:00Z",
+  "retrieved_at": "2026-09-15T10:00:00Z",
+  "content": "For 2026-09-15, Ochre Hill accepts deliveries until 17:08 UTC. The revised time applies to this date only."
+}

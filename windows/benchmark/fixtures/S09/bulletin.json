@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Indigo Field receiving bulletin",
+  "url": "https://bulletins.example.invalid/s09/2026-09-09",
+  "published_at": "2026-09-09T09:00:00Z",
+  "retrieved_at": "2026-09-09T10:00:00Z",
+  "content": "For 2026-09-09, Indigo Field accepts deliveries until 14:56 UTC. The revised time applies to this date only."
+}

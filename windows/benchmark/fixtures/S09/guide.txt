@@ -1,0 +1,8 @@
+Field guide for Indigo Field
+Receiving code: IN-226.
+Daily delivery cutoff: 15:06 UTC.
+Shift coordinator: Team Copper.
+Routing instructions
+Send returned crates to the south window.
+Damaged labels must be reviewed by Team Copper.
+Office hours and fees are published separately.

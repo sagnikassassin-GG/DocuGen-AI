@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Drift Hollow receiving bulletin",
+  "url": "https://bulletins.example.invalid/s04/2026-09-04",
+  "published_at": "2026-09-04T09:00:00Z",
+  "retrieved_at": "2026-09-04T10:00:00Z",
+  "content": "For 2026-09-04, Drift Hollow accepts deliveries until 15:41 UTC. The revised time applies to this date only."
+}

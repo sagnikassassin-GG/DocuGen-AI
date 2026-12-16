@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "North Loom receiving bulletin",
+  "url": "https://bulletins.example.invalid/s14/2026-09-14",
+  "published_at": "2026-09-14T09:00:00Z",
+  "retrieved_at": "2026-09-14T10:00:00Z",
+  "content": "For 2026-09-14, North Loom accepts deliveries until 16:21 UTC. The revised time applies to this date only."
+}

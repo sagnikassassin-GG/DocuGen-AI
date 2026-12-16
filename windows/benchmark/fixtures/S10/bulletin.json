@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Juniper Bank receiving bulletin",
+  "url": "https://bulletins.example.invalid/s10/2026-09-10",
+  "published_at": "2026-09-10T09:00:00Z",
+  "retrieved_at": "2026-09-10T10:00:00Z",
+  "content": "For 2026-09-10, Juniper Bank accepts deliveries until 15:43 UTC. The revised time applies to this date only."
+}

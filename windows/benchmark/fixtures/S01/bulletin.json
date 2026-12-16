@@ -1,0 +1,8 @@
+{
+  "fixture": true,
+  "title": "Alder Reach receiving bulletin",
+  "url": "https://bulletins.example.invalid/s01/2026-09-01",
+  "published_at": "2026-09-01T09:00:00Z",
+  "retrieved_at": "2026-09-01T10:00:00Z",
+  "content": "For 2026-09-01, Alder Reach accepts deliveries until 14:35 UTC. The revised time applies to this date only."
+}
