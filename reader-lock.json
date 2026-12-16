@@ -1,0 +1,8 @@
+{
+  "repo": "onnx-community/roberta-base-squad2-ONNX",
+  "revision": "6d1aeed784b6386659454d3be72de76fad8b73db",
+  "sha256": {
+    "tokenizer.json": "2bb1a22cfbe25b8e5a232b7fc4d7fc5073923b45724a5f813b00811bb6620f66",
+    "onnx/model_quantized.onnx": "b573474247f705a1d0bd21997e690d8b7f8bc4379066fc11498bcdd08f735b6b"
+  }
+}

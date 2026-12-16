@@ -1,0 +1,17 @@
+split,configuration,metric,numerator,denominator,percent
+dev,V6,answer_correctness,40,40,100.0
+dev,V6,tool_selection,40,40,100.0
+dev,V6,memory_accuracy,8,8,100.0
+dev,V6,recall_at_5,16.0,16,100.0
+dev,V6,citation_accuracy,43,43,100.0
+dev,V6,source_support_proxy,39,39,100.0
+dev,V6,unsupported_answer_proxy,0,31,0.0
+dev,V6,answer_coverage,31,40,77.5
+holdout,V6,answer_correctness,160,160,100.0
+holdout,V6,tool_selection,160,160,100.0
+holdout,V6,memory_accuracy,32,32,100.0
+holdout,V6,recall_at_5,64.0,64,100.0
+holdout,V6,citation_accuracy,172,172,100.0
+holdout,V6,source_support_proxy,156,156,100.0
+holdout,V6,unsupported_answer_proxy,0,124,0.0
+holdout,V6,answer_coverage,124,160,77.5
