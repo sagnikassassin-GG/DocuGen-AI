@@ -1,0 +1,22 @@
+{
+  "model": "Xenova/distilbert-base-cased-distilled-squad@bdbb0a5e9c617c3c7ea9f3cbaf2be3ad871bcd7d",
+  "indexes": {
+    "dense": "aa8f8b060edb00e03bfdd08813a2949946c8ba55",
+    "bm25": "22b8d2af71a76161e18dd432d2cee0eefa66e412",
+    "reader": "bdbb0a5e9c617c3c7ea9f3cbaf2be3ad871bcd7d"
+  },
+  "configurations": [
+    "V6"
+  ],
+  "suite": "6110c4c8aeae8c38ef49c68f32297d0df29c53ff7bf65c4924d004d748158545",
+  "started_utc": "2026-12-06T14:00:54.276874+00:00",
+  "os": "Windows-11-10.0.26300-SP0",
+  "cpu": "AMD64 Family 25 Model 33 Stepping 0, AuthenticAMD",
+  "logical_cores": 12,
+  "profile": "replay",
+  "split": "all",
+  "python": "3.12.12",
+  "revision": "1fd309e41fa1265a46d2b5271a4e879b024c140b",
+  "concurrency": 1,
+  "finished_utc": "2026-12-06T14:04:46.597427+00:00"
+}

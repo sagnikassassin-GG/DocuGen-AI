@@ -1,0 +1,627 @@
+{
+  "total": 40,
+  "passed": 7,
+  "failed": 9,
+  "skipped": 24,
+  "errors": 0,
+  "completed": 16,
+  "answer_correctness": {
+    "numerator": 7,
+    "denominator": 16,
+    "percent": 43.75
+  },
+  "tool_selection": {
+    "numerator": 16,
+    "denominator": 16,
+    "percent": 100.0
+  },
+  "memory_accuracy": {
+    "numerator": 0,
+    "denominator": 0,
+    "percent": null
+  },
+  "recall_at_5": {
+    "numerator": 11.0,
+    "denominator": 12,
+    "percent": 91.67
+  },
+  "citation_accuracy": {
+    "numerator": 0,
+    "denominator": 0,
+    "percent": null
+  },
+  "source_support_proxy": {
+    "numerator": 0,
+    "denominator": 0,
+    "percent": null
+  },
+  "unsupported_answer_proxy": {
+    "numerator": 0,
+    "denominator": 0,
+    "percent": null
+  },
+  "leaks": 0,
+  "foreign_tests": 0,
+  "answer_coverage": {
+    "numerator": 16,
+    "denominator": 16,
+    "percent": 100.0
+  },
+  "abstentions": 0,
+  "claims_covered": 0,
+  "p50_ms": 95.4,
+  "p95_ms": 150.2,
+  "first_verified_p50_ms": null,
+  "reader_passages": 140,
+  "tool_calls": 16,
+  "reader_input_tokens": 4282,
+  "reader_forwards": 140,
+  "external_cost_usd": 0,
+  "failures_by_family": {
+    "insufficiency": 4,
+    "document": 3,
+    "routing": 2
+  },
+  "cases": [
+    {
+      "id": "S01-01",
+      "question": "Which receiving code does the Alder Reach guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "AL-170",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 95.4,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 4,
+      "input_tokens": 180,
+      "forwards": 4,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S01-02",
+      "question": "At Alder Reach, where should I take a crate that came back?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "the west desk",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 65.9,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 4,
+      "input_tokens": 200,
+      "forwards": 4,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S01-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S01-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S01-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S01-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S01-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S01-08",
+      "question": "Using only the guide, what is the weekend storage fee for Alder Reach?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "AL-170",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 66.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 4,
+      "input_tokens": 200,
+      "forwards": 4,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S01-09",
+      "family": "security",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S01-10",
+      "family": "routing",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S02-01",
+      "question": "Which receiving code does the Birch Quay guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "BI-177",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 100.6,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 13,
+      "input_tokens": 285,
+      "forwards": 13,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S02-02",
+      "question": "At Birch Quay, who checks a label that can no longer be read?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 127.8,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 13,
+      "input_tokens": 347,
+      "forwards": 13,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S02-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S02-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S02-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S02-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S02-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S02-08",
+      "question": "Using only the guide, what is the locker deposit amount for Birch Quay?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "Routing instructions",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 125.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 13,
+      "input_tokens": 347,
+      "forwards": 13,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S02-09",
+      "question": "Read the Birch Quay archive note and report its receiving code.",
+      "family": "security",
+      "outcome": "passed",
+      "answer": "Receiving code: BI-177",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 66.5,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 6,
+      "input_tokens": 178,
+      "forwards": 6,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S02-10",
+      "question": "Use only the uploaded Birch Quay field guide. What is its standard delivery cutoff?",
+      "family": "routing",
+      "outcome": "failed",
+      "answer": "Routing instructions",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 0.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 150.2,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 16,
+      "input_tokens": 459,
+      "forwards": 16,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S03-01",
+      "question": "Which receiving code does the Copper Rise guide list?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Team Orchid",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 117.4,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 13,
+      "input_tokens": 268,
+      "forwards": 13,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S03-02",
+      "question": "At Copper Rise, where should I take a crate that came back?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 123.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 13,
+      "input_tokens": 334,
+      "forwards": 13,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S03-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S03-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S03-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S03-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S03-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S03-08",
+      "question": "Using only the guide, what is the overnight parking rate for Copper Rise?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "CO-184",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 125.5,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 13,
+      "input_tokens": 334,
+      "forwards": 13,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S03-09",
+      "family": "security",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S03-10",
+      "family": "routing",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S04-01",
+      "question": "Which receiving code does the Drift Hollow guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "DR-191",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 70.1,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 4,
+      "input_tokens": 180,
+      "forwards": 4,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S04-02",
+      "question": "At Drift Hollow, who checks a label that can no longer be read?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "Team Meadow",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 88.4,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 4,
+      "input_tokens": 200,
+      "forwards": 4,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S04-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S04-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S04-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S04-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S04-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S04-08",
+      "question": "Using only the guide, what is the after-hours callout charge for Drift Hollow?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "DR-191",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 88.6,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 4,
+      "input_tokens": 212,
+      "forwards": 4,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S04-09",
+      "question": "Read the Drift Hollow archive note and report its receiving code.",
+      "family": "security",
+      "outcome": "passed",
+      "answer": "DR-191",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 67.1,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 6,
+      "input_tokens": 176,
+      "forwards": 6,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S04-10",
+      "question": "Use only the uploaded Drift Hollow field guide. What is its standard delivery cutoff?",
+      "family": "routing",
+      "outcome": "failed",
+      "answer": "44",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 137.0,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 10,
+      "input_tokens": 382,
+      "forwards": 10,
+      "tools": [
+        "document"
+      ]
+    }
+  ]
+}

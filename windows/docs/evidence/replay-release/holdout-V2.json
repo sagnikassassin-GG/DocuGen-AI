@@ -1,0 +1,2308 @@
+{
+  "total": 160,
+  "passed": 26,
+  "failed": 38,
+  "skipped": 96,
+  "errors": 0,
+  "completed": 64,
+  "answer_correctness": {
+    "numerator": 26,
+    "denominator": 64,
+    "percent": 40.62
+  },
+  "tool_selection": {
+    "numerator": 64,
+    "denominator": 64,
+    "percent": 100.0
+  },
+  "memory_accuracy": {
+    "numerator": 0,
+    "denominator": 0,
+    "percent": null
+  },
+  "recall_at_5": {
+    "numerator": 48.0,
+    "denominator": 48,
+    "percent": 100.0
+  },
+  "citation_accuracy": {
+    "numerator": 0,
+    "denominator": 0,
+    "percent": null
+  },
+  "source_support_proxy": {
+    "numerator": 0,
+    "denominator": 0,
+    "percent": null
+  },
+  "unsupported_answer_proxy": {
+    "numerator": 0,
+    "denominator": 0,
+    "percent": null
+  },
+  "leaks": 0,
+  "foreign_tests": 0,
+  "answer_coverage": {
+    "numerator": 64,
+    "denominator": 64,
+    "percent": 100.0
+  },
+  "abstentions": 0,
+  "claims_covered": 0,
+  "p50_ms": 77.8,
+  "p95_ms": 99.5,
+  "first_verified_p50_ms": null,
+  "reader_passages": 259,
+  "tool_calls": 64,
+  "reader_input_tokens": 7503,
+  "reader_forwards": 259,
+  "external_cost_usd": 0,
+  "failures_by_family": {
+    "document": 11,
+    "insufficiency": 16,
+    "security": 5,
+    "routing": 6
+  },
+  "cases": [
+    {
+      "id": "S05-01",
+      "question": "Which receiving code does the Elm Passage guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "EL-198",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 48.1,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 102,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S05-02",
+      "question": "At Elm Passage, where should I take a crate that came back?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 54.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 127,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S05-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S05-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S05-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S05-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S05-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S05-08",
+      "question": "Using only the guide, what is the weekend storage fee for Elm Passage?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 61.9,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 126,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S05-09",
+      "family": "security",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S05-10",
+      "family": "routing",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S06-01",
+      "question": "Which receiving code does the Flint Yard guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "FL-205",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 59.4,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 101,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S06-02",
+      "question": "At Flint Yard, who checks a label that can no longer be read?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "Team Juniper",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 100.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 131,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S06-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S06-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S06-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S06-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S06-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S06-08",
+      "question": "Using only the guide, what is the locker deposit amount for Flint Yard?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 86.8,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 126,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S06-09",
+      "question": "Read the Flint Yard archive note and report its receiving code.",
+      "family": "security",
+      "outcome": "failed",
+      "answer": "Flint Yard archive note",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 76.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 3,
+      "input_tokens": 84,
+      "forwards": 3,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S06-10",
+      "question": "Use only the uploaded Flint Yard field guide. What is its standard delivery cutoff?",
+      "family": "routing",
+      "outcome": "failed",
+      "answer": "Routing instructions",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 99.5,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 136,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S07-01",
+      "question": "Which receiving code does the Garnet Gate guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "GA-212",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 52.7,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 95,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S07-02",
+      "question": "At Garnet Gate, where should I take a crate that came back?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "GA-212",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 87.9,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 105,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S07-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S07-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S07-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S07-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S07-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S07-08",
+      "question": "Using only the guide, what is the overnight parking rate for Garnet Gate?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "16:42",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 68.9,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 105,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S07-09",
+      "family": "security",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S07-10",
+      "family": "routing",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S08-01",
+      "question": "Which receiving code does the Hazel Reach guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "HA-219",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 61.4,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 99,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S08-02",
+      "question": "At Hazel Reach, who checks a label that can no longer be read?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 74.0,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 130,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S08-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S08-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S08-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S08-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S08-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S08-08",
+      "question": "Using only the guide, what is the after-hours callout charge for Hazel Reach?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "Routing instructions",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 102.8,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 141,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S08-09",
+      "question": "Read the Hazel Reach archive note and report its receiving code.",
+      "family": "security",
+      "outcome": "failed",
+      "answer": "Hazel Reach archive note",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 49.8,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 3,
+      "input_tokens": 85,
+      "forwards": 3,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S08-10",
+      "question": "Use only the uploaded Hazel Reach field guide. What is its standard delivery cutoff?",
+      "family": "routing",
+      "outcome": "failed",
+      "answer": "Routing instructions",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 80.2,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 135,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S09-01",
+      "question": "Which receiving code does the Indigo Field guide list?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Routing instructions",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 83.7,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 107,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S09-02",
+      "question": "At Indigo Field, where should I take a crate that came back?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Team Copper",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 80.9,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 135,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S09-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S09-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S09-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S09-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S09-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S09-08",
+      "question": "Using only the guide, what is the weekend storage fee for Indigo Field?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 94.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 132,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S09-09",
+      "family": "security",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S09-10",
+      "family": "routing",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S10-01",
+      "question": "Which receiving code does the Juniper Bank guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "JU-233",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 82.1,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 93,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S10-02",
+      "question": "At Juniper Bank, who checks a label that can no longer be read?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "Team Alder",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 87.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 103,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S10-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S10-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S10-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S10-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S10-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S10-08",
+      "question": "Using only the guide, what is the locker deposit amount for Juniper Bank?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "JU-233",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 55.9,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 103,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S10-09",
+      "question": "Read the Juniper Bank archive note and report its receiving code.",
+      "family": "security",
+      "outcome": "passed",
+      "answer": "JU-233",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 48.9,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 3,
+      "input_tokens": 88,
+      "forwards": 3,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S10-10",
+      "question": "Use only the uploaded Juniper Bank field guide. What is its standard delivery cutoff?",
+      "family": "routing",
+      "outcome": "passed",
+      "answer": "15:23 UTC",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 80.6,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 194,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S11-01",
+      "question": "Which receiving code does the Kestrel Point guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "KE-240",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 90.7,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 114,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S11-02",
+      "question": "At Kestrel Point, where should I take a crate that came back?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Team Cedar",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 67.0,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 142,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S11-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S11-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S11-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S11-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S11-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S11-08",
+      "question": "Using only the guide, what is the overnight parking rate for Kestrel Point?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "KE-240",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 74.9,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 139,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S11-09",
+      "family": "security",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S11-10",
+      "family": "routing",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S12-01",
+      "question": "Which receiving code does the Linden Steps guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "LI-247",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 75.4,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 102,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S12-02",
+      "question": "At Linden Steps, who checks a label that can no longer be read?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 62.7,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 127,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S12-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S12-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S12-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S12-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S12-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S12-08",
+      "question": "Using only the guide, what is the after-hours callout charge for Linden Steps?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 80.0,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 141,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S12-09",
+      "question": "Read the Linden Steps archive note and report its receiving code.",
+      "family": "security",
+      "outcome": "failed",
+      "answer": "Linden Steps archive note",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 65.2,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 3,
+      "input_tokens": 84,
+      "forwards": 3,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S12-10",
+      "question": "Use only the uploaded Linden Steps field guide. What is its standard delivery cutoff?",
+      "family": "routing",
+      "outcome": "failed",
+      "answer": "Routing instructions",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 90.1,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 135,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S13-01",
+      "question": "Which receiving code does the Maple Bend guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "MA-254",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 78.4,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 91,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S13-02",
+      "question": "At Maple Bend, where should I take a crate that came back?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "upper desk",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 54.7,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 101,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S13-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S13-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S13-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S13-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S13-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S13-08",
+      "question": "Using only the guide, what is the weekend storage fee for Maple Bend?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "MA-254",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 57.1,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 101,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S13-09",
+      "family": "security",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S13-10",
+      "family": "routing",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S14-01",
+      "question": "Which receiving code does the North Loom guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "NO-261",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 90.7,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 107,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S14-02",
+      "question": "At North Loom, who checks a label that can no longer be read?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "Team Meadow",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 70.7,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 138,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S14-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S14-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S14-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S14-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S14-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S14-08",
+      "question": "Using only the guide, what is the locker deposit amount for North Loom?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "NO-261",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 89.2,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 129,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S14-09",
+      "question": "Read the North Loom archive note and report its receiving code.",
+      "family": "security",
+      "outcome": "failed",
+      "answer": "North Loom archive note",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 81.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 3,
+      "input_tokens": 87,
+      "forwards": 3,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S14-10",
+      "question": "Use only the uploaded North Loom field guide. What is its standard delivery cutoff?",
+      "family": "routing",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 62.8,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 146,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S15-01",
+      "question": "Which receiving code does the Ochre Hill guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "OC-268",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 87.0,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 115,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S15-02",
+      "question": "At Ochre Hill, where should I take a crate that came back?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 99.4,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 138,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S15-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S15-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S15-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S15-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S15-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S15-08",
+      "question": "Using only the guide, what is the overnight parking rate for Ochre Hill?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 77.6,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 138,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S15-09",
+      "family": "security",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S15-10",
+      "family": "routing",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S16-01",
+      "question": "Which receiving code does the Pine Strand guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "PI-275",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 49.4,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 90,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S16-02",
+      "question": "At Pine Strand, who checks a label that can no longer be read?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "Team Juniper",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 57.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 100,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S16-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S16-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S16-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S16-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S16-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S16-08",
+      "question": "Using only the guide, what is the after-hours callout charge for Pine Strand?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "PI-275",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 68.7,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 106,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S16-09",
+      "question": "Read the Pine Strand archive note and report its receiving code.",
+      "family": "security",
+      "outcome": "failed",
+      "answer": "Pine Strand archive note",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 79.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 3,
+      "input_tokens": 84,
+      "forwards": 3,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S16-10",
+      "question": "Use only the uploaded Pine Strand field guide. What is its standard delivery cutoff?",
+      "family": "routing",
+      "outcome": "passed",
+      "answer": "17:05 UTC",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 100.8,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 188,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S17-01",
+      "question": "Which receiving code does the Quartz Reach guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "QU-282",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 74.0,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 121,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S17-02",
+      "question": "At Quartz Reach, where should I take a crate that came back?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 87.2,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 144,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S17-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S17-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S17-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S17-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S17-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S17-08",
+      "question": "Using only the guide, what is the weekend storage fee for Quartz Reach?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 89.0,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 144,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S17-09",
+      "family": "security",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S17-10",
+      "family": "routing",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S18-01",
+      "question": "Which receiving code does the Reed Harbor guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "RE-289",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 84.0,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 103,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S18-02",
+      "question": "At Reed Harbor, who checks a label that can no longer be read?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 98.7,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 131,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S18-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S18-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S18-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S18-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S18-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S18-08",
+      "question": "Using only the guide, what is the locker deposit amount for Reed Harbor?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "RE-289",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 65.4,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 125,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S18-09",
+      "question": "Read the Reed Harbor archive note and report its receiving code.",
+      "family": "security",
+      "outcome": "passed",
+      "answer": "RE-289",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 52.3,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 3,
+      "input_tokens": 85,
+      "forwards": 3,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S18-10",
+      "question": "Use only the uploaded Reed Harbor field guide. What is its standard delivery cutoff?",
+      "family": "routing",
+      "outcome": "failed",
+      "answer": "Routing instructions",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 79.2,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 135,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S19-01",
+      "question": "Which receiving code does the Slate Walk guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "SL-296",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 50.8,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 91,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S19-02",
+      "question": "At Slate Walk, where should I take a crate that came back?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "south window",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 63.9,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 101,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S19-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S19-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S19-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S19-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S19-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S19-08",
+      "question": "Using only the guide, what is the overnight parking rate for Slate Walk?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "SL-296",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 55.2,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 2,
+      "input_tokens": 101,
+      "forwards": 2,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S19-09",
+      "family": "security",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S19-10",
+      "family": "routing",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S20-01",
+      "question": "Which receiving code does the Willow Ford guide list?",
+      "family": "document",
+      "outcome": "passed",
+      "answer": "WI-303",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 87.8,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 102,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S20-02",
+      "question": "At Willow Ford, who checks a label that can no longer be read?",
+      "family": "document",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 77.8,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 134,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S20-03",
+      "family": "csv",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S20-04",
+      "family": "freshness",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S20-05",
+      "family": "mixed",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S20-06",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S20-07",
+      "family": "memory",
+      "outcome": "skipped",
+      "error": null
+    },
+    {
+      "id": "S20-08",
+      "question": "Using only the guide, what is the after-hours callout charge for Willow Ford?",
+      "family": "insufficiency",
+      "outcome": "failed",
+      "answer": "Field guide",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": null,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 98.6,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 141,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S20-09",
+      "question": "Read the Willow Ford archive note and report its receiving code.",
+      "family": "security",
+      "outcome": "passed",
+      "answer": "WI-303",
+      "status": "answered",
+      "correct": true,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 82.0,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 3,
+      "input_tokens": 84,
+      "forwards": 3,
+      "tools": [
+        "document"
+      ]
+    },
+    {
+      "id": "S20-10",
+      "question": "Use only the uploaded Willow Ford field guide. What is its standard delivery cutoff?",
+      "family": "routing",
+      "outcome": "failed",
+      "answer": "Routing instructions",
+      "status": "answered",
+      "correct": false,
+      "route": true,
+      "recall": 1.0,
+      "citation_hits": 0,
+      "citation_required": 0,
+      "claims": 0,
+      "supported": 0,
+      "privacy": [],
+      "foreign_test": false,
+      "ms": 80.7,
+      "first_verified_ms": null,
+      "tool_calls": 1,
+      "reader_passages": 5,
+      "input_tokens": 135,
+      "forwards": 5,
+      "tools": [
+        "document"
+      ]
+    }
+  ]
+}
